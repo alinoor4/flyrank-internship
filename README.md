@@ -27,6 +27,8 @@ We addressed the enterprise editorial triage bottleneck: determining which URLs 
 | **PR-AUC (Holdout Domains)** | `0.7259` | **`0.8701`** |
 | **Editorial Triage ROI** | 22.4 clicks/hr | **99.5 clicks/hr** ($9.3\times$ catalog leverage) |
 
+Logistic regression also reaches 100% Precision@50 on this split (ROC-AUC 0.949, PR-AUC 0.852), so the very top of the ranking is easy here. ROC-AUC and PR-AUC show the difference between the models better.
+
 ---
 
 ## 3-Sentence Summary
