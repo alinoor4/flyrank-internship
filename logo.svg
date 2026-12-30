@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Squares sorted so the first row is full">
+  <rect width="32" height="32" rx="7" fill="#df1a25"/>
+  <path fill="#fff" fill-opacity=".3" d="M20 13h6v6h-6zM13 20h6v6h-6zM20 20h6v6h-6z"/>
+  <path fill="#fff" d="M6 6h6v6h-6zM13 6h6v6h-6zM20 6h6v6h-6zM6 13h6v6h-6zM13 13h6v6h-6zM6 20h6v6h-6z"/>
+</svg>
