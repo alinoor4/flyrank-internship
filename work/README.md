@@ -9,6 +9,7 @@ This directory contains the completed experiment notebooks, visualizations, data
 ```text
 work/
 ├── index.html                  # Local mirror of the published research paper
+├── build_page_data.py          # Rebuilds the results from the CSV and fills in the page
 ├── capstone_report.md          # 8-section research report matching internship rubric
 ├── capstone_report_template.md # Original grading template reference
 ├── notebooks/                  # All 10 completed assignment and capstone notebooks
