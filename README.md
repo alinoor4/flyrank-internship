@@ -1,5 +1,3 @@
-<img src="logo.svg" width="56" alt="">
-
 # Which pages should an editor fix first?
 
 A machine learning project that ranks web pages for editorial review. It looks at one month of search data and guesses which pages will get at least 5 clicks in the next 30 days.
